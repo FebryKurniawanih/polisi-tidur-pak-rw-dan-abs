@@ -1,6 +1,6 @@
 # Naskah: Pak RW vs Bokem
 
-Status: draf, belum dikunci. Sekitar 183 kata, perkiraan 70-75 detik termasuk jeda bunyi.
+Status: disetujui FK, 25 Des 2026. Sekitar 183 kata, perkiraan 70-75 detik termasuk jeda bunyi.
 Judul usulan: "Rem Udah Pol, Kok Malah Nyungsep?"
 
 | # | Ucapan | Teks layar | Gambar |

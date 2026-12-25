@@ -14,3 +14,9 @@ pip install bpy==5.3.1 scikit-image scipy
 python bokem_3d/buat_bokem.py 1
 python bokem_3d/buat_bokem.py 2
 ```
+
+## Pratinjau bokem
+
+![Bokem berdiri](bokem_3d/bokem_berdiri.jpg)
+
+![Bokem naik motor, kaget](bokem_3d/bokem_naik_motor.jpg)
