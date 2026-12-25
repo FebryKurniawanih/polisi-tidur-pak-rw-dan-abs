@@ -18,11 +18,13 @@ python bokem_3d/buat_bokem.py 2
 
 ## Pratinjau jalan kampung dan roda ABS
 
-Dibuat oleh `aset_3d/buat_jalan.py` dan `aset_3d/buat_abs.py`.
+Dibuat oleh `buat_jalan.py`, `buat_abs.py`, dan `buat_kecil.py` di folder `aset_3d`.
 
 ![Jalan kampung](aset_3d/pratinjau_jalan.jpg)
 
 ![Roda ABS](aset_3d/pratinjau_abs.jpg)
+
+![Ayam, layangan, kerikil](aset_3d/pratinjau_kecil.jpg)
 
 ## Pratinjau bokem
 

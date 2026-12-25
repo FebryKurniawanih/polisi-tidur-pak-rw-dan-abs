@@ -47,4 +47,4 @@ Detik di bawah hanya perkiraan. Saat rakit, gerakan diikat ke kata pemicu, mengi
 | Polisi tidur (polos dan bercat) | 3, 5, 6, 12, 13 | Versi pertama: di `jalan_kampung.blend` |
 | Roda potong: cakram, kampas, sensor, katup | 7, 9, 10 | Versi pertama: `aset_3d/roda_abs.blend` |
 | Cangkir kopi | 3, 14 | Versi pertama: di teras `jalan_kampung.blend` |
-| Ayam, layangan, kerikil | 2, 11, 13 | Belum dibuat |
+| Ayam, layangan, kerikil | 2, 11, 13 | Versi pertama: `aset_3d/aset_kecil.blend` |
