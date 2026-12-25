@@ -4,6 +4,7 @@ Film short vertikal: Pak RW bikin polisi tidur karena bokem kebut-kebutan, lalu 
 
 - `naskah.md`: naskah, catatan produksi, dan fakta bersumber
 - `storyboard.md`: storyboard 14 adegan dan daftar aset
+- `keputusan.md`: keputusan, aturan produksi, kekurangan aset, dan langkah berikutnya
 - `bokem_3d/bokem1.blend`, `bokem2.blend`: figur 3D dengan rangka tulang (Blender 5.3)
 - `bokem_3d/1_berdiri.png`, `2_naik_motor_kaget.png`: gambar pratinjau
 - `bokem_3d/buat_bokem.py`, `render.py`: skrip pembuat figur dan render

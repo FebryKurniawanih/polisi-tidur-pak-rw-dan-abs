@@ -41,8 +41,8 @@ Detik di bawah hanya perkiraan. Saat rakit, gerakan diikat ke kata pemicu, mengi
 | Aset | Dipakai di adegan | Status |
 |---|---|---|
 | Bokem 1 dan 2 | 1, 2, 4-6, 8, 11-13 | Versi pertama sudah ada |
-| Pak RW dan teras | 3, 14 | Karakter sudah dibuat FK, file belum diterima |
-| Vario dan Aerox | 1, 2, 4-9, 12, 13 | File ada di FK, belum diterima |
+| Pak RW dan teras | 3, 14 | Teras sudah ada. Karakter ada di komputer FK |
+| Vario dan Aerox | 1, 2, 4-9, 12, 13 | Ada di komputer FK |
 | Jalan kampung, pos ronda, jemuran, pagar | 1-6, 12-14 | Versi pertama: `aset_3d/jalan_kampung.blend` |
 | Polisi tidur (polos dan bercat) | 3, 5, 6, 12, 13 | Versi pertama: di `jalan_kampung.blend` |
 | Roda potong: cakram, kampas, sensor, katup | 7, 9, 10 | Versi pertama: `aset_3d/roda_abs.blend` |
