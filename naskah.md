@@ -1,6 +1,6 @@
 # Naskah: Pak RW vs Bokem
 
-Status: disetujui FK, 25 Des 2026. Sekitar 183 kata, perkiraan 70-75 detik termasuk jeda bunyi.
+Status: disetujui FK, 25 Des 2026. Sekitar 183 kata, perkiraan 65-70 detik termasuk jeda bunyi.
 Judul usulan: "Rem Udah Pol, Kok Malah Nyungsep?"
 
 | # | Ucapan | Teks layar | Gambar |
@@ -34,6 +34,6 @@ Dicek lewat ringkasan pencarian; halaman aslinya belum dibaca langsung.
 | Di kerikil lepas, jarak berhenti dengan ABS bisa lebih panjang (rata-rata 27%, kemungkinan uji mobil; angka tidak diucapkan) | Resmi | [NHTSA/SAE 1999-01-1287](https://www.nhtsa.gov/sites/nhtsa.dot.gov/files/sae1999-01-1287.pdf) |
 | Aerox dan Vario 160 dijual dalam versi ABS dan non-ABS | Media | [Zigwheels](https://www.zigwheels.co.id/motovaganza/honda-vario-160-vs-yamaha-aerox-155-connected-abs-unggul-mana/), [Autofun](https://www.autofun.co.id/berita-motor/beda-karakter-mesin-honda-vario-160-2022-dan-yamaha-aerox-155-2022-pilih-kalem-atau-njengat-44195) |
 
-## Belum beres
-- Cek spesifikasi resmi Yamaha: ABS Aerox memang bekerja di roda depan (adegan 9).
+## Catatan pemeriksaan
+- (Beres) ABS Aerox hanya di rem depan. Tingkat: media. Sumber: [Zigwheels](https://www.zigwheels.co.id/motor-baru/yamaha/aerox-connected/?amp=1), [detikOto](https://oto.detik.com/motor/d-5237751/yamaha-aerox-155-connected-spesifikasi-fitur-dan-harga).
 - Ukuran, warna, dan izin polisi tidur: sumber saling berbeda, jangan dipakai.
