@@ -1,6 +1,6 @@
 # Storyboard: Pak RW vs Bokem
 
-Status: draf, menunggu persetujuan FK. Format 1080x1920, 30 fps.
+Status: disetujui FK, 25 Des 2026. Format 1080x1920, 30 fps.
 Total sekitar 65 detik (183 kata, tempo 170 kata per menit) ditambah jeda bunyi, jadi sekitar 65-70 detik.
 Detik di bawah hanya perkiraan. Saat rakit, gerakan diikat ke kata pemicu, mengikuti rekaman suara.
 
@@ -43,7 +43,8 @@ Detik di bawah hanya perkiraan. Saat rakit, gerakan diikat ke kata pemicu, mengi
 | Bokem 1 dan 2 | 1, 2, 4-6, 8, 11-13 | Versi pertama sudah ada |
 | Pak RW dan teras | 3, 14 | Karakter sudah dibuat FK, file belum diterima |
 | Vario dan Aerox | 1, 2, 4-9, 12, 13 | File ada di FK, belum diterima |
-| Jalan kampung, pos ronda, jemuran, pagar | 1-6, 12-14 | Belum dibuat |
-| Polisi tidur | 3, 5, 6, 12, 13 | Belum dibuat |
-| Roda potong: cakram, kampas, sensor, katup | 7, 9, 10 | Belum dibuat |
-| Ayam, cangkir kopi, layangan, kerikil | 2, 3, 11, 13, 14 | Belum dibuat |
+| Jalan kampung, pos ronda, jemuran, pagar | 1-6, 12-14 | Versi pertama: `aset_3d/jalan_kampung.blend` |
+| Polisi tidur (polos dan bercat) | 3, 5, 6, 12, 13 | Versi pertama: di `jalan_kampung.blend` |
+| Roda potong: cakram, kampas, sensor, katup | 7, 9, 10 | Versi pertama: `aset_3d/roda_abs.blend` |
+| Cangkir kopi | 3, 14 | Versi pertama: di teras `jalan_kampung.blend` |
+| Ayam, layangan, kerikil | 2, 11, 13 | Belum dibuat |

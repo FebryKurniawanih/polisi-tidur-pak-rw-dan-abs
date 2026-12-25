@@ -16,6 +16,14 @@ python bokem_3d/buat_bokem.py 1
 python bokem_3d/buat_bokem.py 2
 ```
 
+## Pratinjau jalan kampung dan roda ABS
+
+Dibuat oleh `aset_3d/buat_jalan.py` dan `aset_3d/buat_abs.py`.
+
+![Jalan kampung](aset_3d/pratinjau_jalan.jpg)
+
+![Roda ABS](aset_3d/pratinjau_abs.jpg)
+
 ## Pratinjau bokem
 
 ![Bokem berdiri](bokem_3d/bokem_berdiri.jpg)
